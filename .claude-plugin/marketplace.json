@@ -1,0 +1,12 @@
+{
+  "name": "ensayos-marketplace",
+  "owner": { "name": "it_was_the_technician" },
+  "plugins": [
+    {
+      "name": "ensayos-electricos",
+      "source": "./plugins/ensayos-electricos",
+      "description": "106 plantillas Excel de ensayos eléctricos con evaluación IEC/IEEE/Chile, scripts, skills y agentes.",
+      "version": "0.1.0"
+    }
+  ]
+}

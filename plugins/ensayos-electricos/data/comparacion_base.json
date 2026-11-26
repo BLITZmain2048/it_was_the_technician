@@ -1,0 +1,82 @@
+[
+  {
+    "archivo": "01_Relacion_de_Transformacion_y_Grupo.xlsx",
+    "raiz": "c64c082d35e3df6777bb16e0fd1d1743572d912d4ba1fb53bdc3019a89d39259",
+    "claude_outputs": "c64c082d35e3df6777bb16e0fd1d1743572d912d4ba1fb53bdc3019a89d39259"
+  },
+  {
+    "archivo": "02_Resistencia_de_Devanados.xlsx",
+    "raiz": "96343e0ac52c02259b8e7f684ac9e269f13c52a189d089d23e7eba7fb148f8fd",
+    "claude_outputs": "96343e0ac52c02259b8e7f684ac9e269f13c52a189d089d23e7eba7fb148f8fd"
+  },
+  {
+    "archivo": "03_Perdidas_y_Corriente_en_Vacio.xlsx",
+    "raiz": "206ff38994537a49eb8b39df061a8b68785d1113133fa65d14b69b9c5a74576c",
+    "claude_outputs": "206ff38994537a49eb8b39df061a8b68785d1113133fa65d14b69b9c5a74576c"
+  },
+  {
+    "archivo": "04_Impedancia_y_Perdidas_en_Carga.xlsx",
+    "raiz": "c08e7eee6b439b55799c12adab1c1bdd10bea7059f9b96cfc8c1dc30e96864ac",
+    "claude_outputs": "c08e7eee6b439b55799c12adab1c1bdd10bea7059f9b96cfc8c1dc30e96864ac"
+  },
+  {
+    "archivo": "05_Resistencia_de_Aislacion_IR_PI.xlsx",
+    "raiz": "ca668839970690d48a755f8c5ab8a6a2758ce7dcc974146e6a9089caadda7cae",
+    "claude_outputs": "ca668839970690d48a755f8c5ab8a6a2758ce7dcc974146e6a9089caadda7cae"
+  },
+  {
+    "archivo": "06_Factor_de_Potencia_tan_delta_Capacitancia.xlsx",
+    "raiz": "eb6a08af15ec9c7a445dbcfc8d1919ccdbb91859e82d50b7f7de97919e51c175",
+    "claude_outputs": "eb6a08af15ec9c7a445dbcfc8d1919ccdbb91859e82d50b7f7de97919e51c175"
+  },
+  {
+    "archivo": "07_Tension_Aplicada_e_Inducida.xlsx",
+    "raiz": "f534654f3aceccf202a2ead6adfdad2007dc0d09a15a4a4f3f84e502adc4d6c3",
+    "claude_outputs": "f534654f3aceccf202a2ead6adfdad2007dc0d09a15a4a4f3f84e502adc4d6c3"
+  },
+  {
+    "archivo": "08_Impulso_Atmosferico.xlsx",
+    "raiz": "b53f9a4230ab9d5e08ce423f96667abe1151cd3779315ac9b4b599bb62a6a560",
+    "claude_outputs": "b53f9a4230ab9d5e08ce423f96667abe1151cd3779315ac9b4b599bb62a6a560"
+  },
+  {
+    "archivo": "09_Descargas_Parciales.xlsx",
+    "raiz": "6ada80a0e4d16723c718274ad66ce9ec6e5731437dc592dc0e318b37100ed6df",
+    "claude_outputs": "6ada80a0e4d16723c718274ad66ce9ec6e5731437dc592dc0e318b37100ed6df"
+  },
+  {
+    "archivo": "10_Calentamiento.xlsx",
+    "raiz": "54e38fff53cd825c6a401171f8cedc21ccef1ba96737b612a93ababfe4b4fae9",
+    "claude_outputs": "54e38fff53cd825c6a401171f8cedc21ccef1ba96737b612a93ababfe4b4fae9"
+  },
+  {
+    "archivo": "11_Nivel_de_Ruido.xlsx",
+    "raiz": "5bd817c33dd4d3aa033ff378f670b99ec793122982c2acddc8e0f8c165fa0828",
+    "claude_outputs": "5bd817c33dd4d3aa033ff378f670b99ec793122982c2acddc8e0f8c165fa0828"
+  },
+  {
+    "archivo": "12_FRA_Respuesta_en_Frecuencia.xlsx",
+    "raiz": "a89e6470aeff853e5e0658dfc7e055eebae693323f58444694bb8b9a88b0985b",
+    "claude_outputs": "a89e6470aeff853e5e0658dfc7e055eebae693323f58444694bb8b9a88b0985b"
+  },
+  {
+    "archivo": "13_DGA_Gases_Disueltos.xlsx",
+    "raiz": "bdd756f9dda0530e5e4c4289256c4170bbae1e7ba1b1207eca29eabaf84459c8",
+    "claude_outputs": "bdd756f9dda0530e5e4c4289256c4170bbae1e7ba1b1207eca29eabaf84459c8"
+  },
+  {
+    "archivo": "14_Aceite_Aislante.xlsx",
+    "raiz": "121ef45d6d1bbabcf410265299a47a76cae226574b1cfa171d730edd51677060",
+    "claude_outputs": "121ef45d6d1bbabcf410265299a47a76cae226574b1cfa171d730edd51677060"
+  },
+  {
+    "archivo": "15_Corriente_de_Excitacion_Baja_Tension.xlsx",
+    "raiz": "f3fe0107c2a669984747c93f1e546e61a91744dd5b76a899609b19e0aba02638",
+    "claude_outputs": "f3fe0107c2a669984747c93f1e546e61a91744dd5b76a899609b19e0aba02638"
+  },
+  {
+    "archivo": "16_Impedancia_de_Secuencia_Cero.xlsx",
+    "raiz": "cb7dd2b24ee0387bf09d7a968e4bb628e48c469c584c2a7253942a9f150d4dda",
+    "claude_outputs": "cb7dd2b24ee0387bf09d7a968e4bb628e48c469c584c2a7253942a9f150d4dda"
+  }
+]

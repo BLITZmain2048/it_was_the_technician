@@ -1,0 +1,19 @@
+{
+  "name": "ensayos-electricos",
+  "version": "0.1.0",
+  "description": "106 plantillas Excel de ensayos y cálculos eléctricos (transformadores, TC/TT, pararrayos, AT, aparamenta, cables, máquinas, puesta a tierra, líneas, sistemas de potencia, instalaciones, ERNC) con evaluación IEC/IEEE/Chile, scripts para llenar, recalcular, emitir veredicto y auditar, y agentes de ingeniería.",
+  "author": {
+    "name": "it_was_the_technician"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "ensayos",
+    "transformadores",
+    "IEC 60076",
+    "IEEE C57",
+    "normativa chilena",
+    "excel",
+    "alta tension",
+    "sistemas de potencia"
+  ]
+}

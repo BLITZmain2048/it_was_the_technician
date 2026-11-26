@@ -1,0 +1,20 @@
+{
+  "name": "ensayos-electricos",
+  "version": "0.1.0",
+  "description": "106 plantillas Excel de ensayos y cálculos eléctricos con evaluación IEC/IEEE/Chile, scripts para llenar, recalcular, emitir veredicto y auditar.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Ensayos eléctricos",
+    "shortDescription": "Plantillas de ensayo con veredicto normativo IEC/IEEE/Chile",
+    "longDescription": "Selecciona la plantilla adecuada entre 106 libros, carga mediciones, recalcula, emite veredicto por normativa con estado CONTRASTADO/VERIFICAR, audita libros y crea plantillas nuevas con el mismo estándar.",
+    "developerName": "it_was_the_technician",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "¿Qué plantilla uso para un ensayo de relación de transformación?",
+      "Evalúa estas mediciones de resistencia de devanados con la plantilla TB-02.",
+      "Audita todas las plantillas del área SP."
+    ],
+    "brandColor": "#1F4E79"
+  }
+}

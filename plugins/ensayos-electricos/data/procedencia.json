@@ -1,0 +1,638 @@
+[
+  {
+    "id": "AP-01",
+    "origen": "03_entregables/AP/AP-01_Interruptor_Tiempos_Sincronismo.xlsx",
+    "archivo": "plantillas/AP/AP-01_Interruptor_Tiempos_Sincronismo.xlsx",
+    "sha256": "da2948d9ac6507c6d86cae82078c39ceb2888a620b279a5393b07d785c648e47"
+  },
+  {
+    "id": "AP-02",
+    "origen": "03_entregables/AP/AP-02_Resistencia_Contactos.xlsx",
+    "archivo": "plantillas/AP/AP-02_Resistencia_Contactos.xlsx",
+    "sha256": "1afcc07fc690bb35a4bc21bd3dc043cc0cc6709d12e808207aad18d4c7d83eb3"
+  },
+  {
+    "id": "AP-03",
+    "origen": "03_entregables/AP/AP-03_Gas_SF6.xlsx",
+    "archivo": "plantillas/AP/AP-03_Gas_SF6.xlsx",
+    "sha256": "578b10bcc8a3147d752b72e3e6ba7315e70bd3f845d5bb793aaf16a4bd4e823e"
+  },
+  {
+    "id": "AP-04",
+    "origen": "03_entregables/AP/AP-04_Seccionadores.xlsx",
+    "archivo": "plantillas/AP/AP-04_Seccionadores.xlsx",
+    "sha256": "c3f9922cafdf4a87fb6247cf8478a50adc1cb8fd1ec46f206b237534fd02e120"
+  },
+  {
+    "id": "AP-05",
+    "origen": "03_entregables/AP/AP-05_Tableros_MT.xlsx",
+    "archivo": "plantillas/AP/AP-05_Tableros_MT.xlsx",
+    "sha256": "ac3e038f064bfd2249d945bc23b4fb2246556bf73c4ee06768a3f28e20968eea"
+  },
+  {
+    "id": "AP-06",
+    "origen": "03_entregables/AP/AP-06_Tableros_BT.xlsx",
+    "archivo": "plantillas/AP/AP-06_Tableros_BT.xlsx",
+    "sha256": "96eacada40847373b97f6543a17b30c6ed9ddbecbdec062388b8ca62114f95da"
+  },
+  {
+    "id": "AP-07",
+    "origen": "03_entregables/AP/AP-07_Baterias_Capacidad_Estado.xlsx",
+    "archivo": "plantillas/AP/AP-07_Baterias_Capacidad_Estado.xlsx",
+    "sha256": "7fa33804c9b472cc56f3c9750e0474a92848b1fbb0d7a02df2c319cb37e79169"
+  },
+  {
+    "id": "AP-08",
+    "origen": "03_entregables/AP/AP-08_Dimensionamiento_Baterias.xlsx",
+    "archivo": "plantillas/AP/AP-08_Dimensionamiento_Baterias.xlsx",
+    "sha256": "866203f9ad50bf255347f5ca079ffe57ba1191d6296c0a25be694683451b4ded"
+  },
+  {
+    "id": "AT-01",
+    "origen": "03_entregables/AT/AT-01_Fuente_AC_Resonancia.xlsx",
+    "archivo": "plantillas/AT/AT-01_Fuente_AC_Resonancia.xlsx",
+    "sha256": "8ee2a00e7300255233173ff39c8ac619b068f0135c6f292bca0b00c56e7a7546"
+  },
+  {
+    "id": "AT-02",
+    "origen": "03_entregables/AT/AT-02_Generador_Impulso.xlsx",
+    "archivo": "plantillas/AT/AT-02_Generador_Impulso.xlsx",
+    "sha256": "472b821a10f024cf52ee9ac64eecf271173a29d64479ef8651da24825f486d5d"
+  },
+  {
+    "id": "AT-03",
+    "origen": "03_entregables/AT/AT-03_Estadistica_Disruptivos.xlsx",
+    "archivo": "plantillas/AT/AT-03_Estadistica_Disruptivos.xlsx",
+    "sha256": "1f86e0adf2668f398e96aeef8ce465b6177e9386b0c86cde666ceebad43b2c7a"
+  },
+  {
+    "id": "AT-04",
+    "origen": "03_entregables/AT/AT-04_Incertidumbre_GUM.xlsx",
+    "archivo": "plantillas/AT/AT-04_Incertidumbre_GUM.xlsx",
+    "sha256": "1f1b4cbc4e122be0953407a9eb02355ec77cd054c89937e9c298978f3e2423a0"
+  },
+  {
+    "id": "AT-05",
+    "origen": "03_entregables/AT/AT-05_DP_Calibracion_Sensibilidad.xlsx",
+    "archivo": "plantillas/AT/AT-05_DP_Calibracion_Sensibilidad.xlsx",
+    "sha256": "609dbc3f58594e43abf89900f758085609476c342aa14fc39f317dd6d87e0079"
+  },
+  {
+    "id": "CA-01",
+    "origen": "03_entregables/CA/CA-01_Resistencia_aislacion_PI.xlsx",
+    "archivo": "plantillas/CA/CA-01_Resistencia_aislacion_PI.xlsx",
+    "sha256": "bca9663ee73adbf7de7373252a4acb3909fd97184280e7723636eb41c4964a26"
+  },
+  {
+    "id": "CA-02",
+    "origen": "03_entregables/CA/CA-02_Ensayo_VLF_tan_delta.xlsx",
+    "archivo": "plantillas/CA/CA-02_Ensayo_VLF_tan_delta.xlsx",
+    "sha256": "1320b6a51f20bfafc74139549aa95fbbf1b24af321d86452147d2d223a95e650"
+  },
+  {
+    "id": "CA-03",
+    "origen": "03_entregables/CA/CA-03_Descargas_parciales_cables.xlsx",
+    "archivo": "plantillas/CA/CA-03_Descargas_parciales_cables.xlsx",
+    "sha256": "c2e5acf1c2d829fe4403405fd149da94e1a131b8f1be26a79afa426aa239f0ed"
+  },
+  {
+    "id": "CA-04",
+    "origen": "03_entregables/CA/CA-04_Cubierta_y_pantalla.xlsx",
+    "archivo": "plantillas/CA/CA-04_Cubierta_y_pantalla.xlsx",
+    "sha256": "75ed00f61e8f508a14471d96a40aca9c27c6bd17b7a60084f9e8c8d04eb3ee3a"
+  },
+  {
+    "id": "CA-05",
+    "origen": "03_entregables/CA/CA-05_Cortocircuito_conductor_pantalla.xlsx",
+    "archivo": "plantillas/CA/CA-05_Cortocircuito_conductor_pantalla.xlsx",
+    "sha256": "bc1c9eb84740c571c23119c09fbdbf8135ae99bc59beeae9b2a94d32cceb0841"
+  },
+  {
+    "id": "CA-06",
+    "origen": "03_entregables/CA/CA-06_Ampacidad_simplificada.xlsx",
+    "archivo": "plantillas/CA/CA-06_Ampacidad_simplificada.xlsx",
+    "sha256": "7bec890c3e3f4748c9633f28bad3aaccc81166fda74b1ef2ee2acdab40838bbb"
+  },
+  {
+    "id": "CA-07",
+    "origen": "03_entregables/CA/CA-07_Seleccion_conductor_BT.xlsx",
+    "archivo": "plantillas/CA/CA-07_Seleccion_conductor_BT.xlsx",
+    "sha256": "63c3d9b4724944dc3b7574fde38feda42ec4e697b9e2e14cfccc78249f17a7f0"
+  },
+  {
+    "id": "ER-01",
+    "origen": "03_entregables/ER/ER-01_Dimensionamiento_strings_FV.xlsx",
+    "archivo": "plantillas/ER/ER-01_Dimensionamiento_strings_FV.xlsx",
+    "sha256": "0bfa7bd42040a375df6886cb69c038a57fab40580c8c7c972445fae05b23d248"
+  },
+  {
+    "id": "ER-02",
+    "origen": "03_entregables/ER/ER-02_Puesta_servicio_FV.xlsx",
+    "archivo": "plantillas/ER/ER-02_Puesta_servicio_FV.xlsx",
+    "sha256": "5f638c265e8ce4dc38ba9bedb6232c1dd1642a578859303c508e538a423c11c7"
+  },
+  {
+    "id": "ER-03",
+    "origen": "03_entregables/ER/ER-03_BESS_capacidad_eficiencia_degradacion.xlsx",
+    "archivo": "plantillas/ER/ER-03_BESS_capacidad_eficiencia_degradacion.xlsx",
+    "sha256": "e50f555c828410300bff71df2bc52c9d455a249609e909768a42277fb91b1080"
+  },
+  {
+    "id": "GM-01",
+    "origen": "03_entregables/GM/GM-01_Tendencia_historica.xlsx",
+    "archivo": "plantillas/GM/GM-01_Tendencia_historica.xlsx",
+    "sha256": "68232f40ddd88966deccb3ace1b270cefdf3e56e4c880409febd6b2f4688cf07"
+  },
+  {
+    "id": "GM-02",
+    "origen": "03_entregables/GM/GM-02_Informe_ensayo_imprimible.xlsx",
+    "archivo": "plantillas/GM/GM-02_Informe_ensayo_imprimible.xlsx",
+    "sha256": "74a7f8e97d363a8a5f5c139f6a8bb833d64a223de69ec3b046dbc1a8d4d440b6"
+  },
+  {
+    "id": "GM-03",
+    "origen": "03_entregables/GM/GM-03_Indice_salud_informativo.xlsx",
+    "archivo": "plantillas/GM/GM-03_Indice_salud_informativo.xlsx",
+    "sha256": "6d3e833941b9cbd6fbece8de080d0e8f1e0b563b13b2b22b2125b148d35897dd"
+  },
+  {
+    "id": "IC-01",
+    "origen": "03_entregables/IC/IC-01_Verificacion_instalacion_BT.xlsx",
+    "archivo": "plantillas/IC/IC-01_Verificacion_instalacion_BT.xlsx",
+    "sha256": "284709d0a0e62a6c8f97e119da84630892b52418053d6951c98be4479ebb4fbb"
+  },
+  {
+    "id": "IC-02",
+    "origen": "03_entregables/IC/IC-02_Coordinacion_proteccion_conductor.xlsx",
+    "archivo": "plantillas/IC/IC-02_Coordinacion_proteccion_conductor.xlsx",
+    "sha256": "26ac99da2e938c3c1be64f080289eb8794fd87e97e6a5efb122496304268cc34"
+  },
+  {
+    "id": "IC-03",
+    "origen": "03_entregables/IC/IC-03_Cuadro_cargas_demanda_maxima.xlsx",
+    "archivo": "plantillas/IC/IC-03_Cuadro_cargas_demanda_maxima.xlsx",
+    "sha256": "655a0675c760a157b4918d61657a1cb9b19e2c88198ff317655207f75286cbe2"
+  },
+  {
+    "id": "IC-04",
+    "origen": "03_entregables/IC/IC-04_Dimensionamiento_grupo_electrogeno.xlsx",
+    "archivo": "plantillas/IC/IC-04_Dimensionamiento_grupo_electrogeno.xlsx",
+    "sha256": "defb64c0a8369d3917d8b17b58a17d8d88e341612b4b1b9447478ab32ee095c7"
+  },
+  {
+    "id": "LT-01",
+    "origen": "03_entregables/LT/LT-01_Parametros_Linea_Modelo_Pi.xlsx",
+    "archivo": "plantillas/LT/LT-01_Parametros_Linea_Modelo_Pi.xlsx",
+    "sha256": "fbcbd0be5b9a484aedae893ee786dcd7a649abe097137b595038d9a8f4356669"
+  },
+  {
+    "id": "LT-02",
+    "origen": "03_entregables/LT/LT-02_Capacidad_Termica_IEEE738.xlsx",
+    "archivo": "plantillas/LT/LT-02_Capacidad_Termica_IEEE738.xlsx",
+    "sha256": "3a9707afe26bde7ae20cd148dc93632b6d775faeb8789ead80f9039704164601"
+  },
+  {
+    "id": "LT-03",
+    "origen": "03_entregables/LT/LT-03_Flecha_Tension_Distancias.xlsx",
+    "archivo": "plantillas/LT/LT-03_Flecha_Tension_Distancias.xlsx",
+    "sha256": "2694b5aed8c91ffeab7b764d34f82e2c56020189d54568b60021be9a86d9947a"
+  },
+  {
+    "id": "LT-04",
+    "origen": "03_entregables/LT/LT-04_Campos_Electricos_Magneticos.xlsx",
+    "archivo": "plantillas/LT/LT-04_Campos_Electricos_Magneticos.xlsx",
+    "sha256": "fa6df1e6ad817bb5d8cc4b1723f04bb84881184a65c8f262677b8300abc6659d"
+  },
+  {
+    "id": "MR-01",
+    "origen": "03_entregables/MR/MR-01_Aislacion_IR_PI_DAR.xlsx",
+    "archivo": "plantillas/MR/MR-01_Aislacion_IR_PI_DAR.xlsx",
+    "sha256": "622cbc8eb1e5abe8c129dd614e2e5daffc5fa9b800fc89bf8ef5d3b4872e3caf"
+  },
+  {
+    "id": "MR-02",
+    "origen": "03_entregables/MR/MR-02_Motor_Induccion_Eficiencia.xlsx",
+    "archivo": "plantillas/MR/MR-02_Motor_Induccion_Eficiencia.xlsx",
+    "sha256": "fde56e4b45b32920730f35904393adb51d720e5aba16d6c901d238ad16ca19e6"
+  },
+  {
+    "id": "MR-03",
+    "origen": "03_entregables/MR/MR-03_Elevacion_Temperatura.xlsx",
+    "archivo": "plantillas/MR/MR-03_Elevacion_Temperatura.xlsx",
+    "sha256": "cfe39e2ccde12d45cf7ce9f361fea795afc541be3c6f8157be9b528620bc0737"
+  },
+  {
+    "id": "MR-04",
+    "origen": "03_entregables/MR/MR-04_Vibracion.xlsx",
+    "archivo": "plantillas/MR/MR-04_Vibracion.xlsx",
+    "sha256": "1a0431ac79a71d91b9971916f8d5bf1179433b78f0a8190e5371680d6c090a4a"
+  },
+  {
+    "id": "MR-05",
+    "origen": "03_entregables/MR/MR-05_DP_Estator.xlsx",
+    "archivo": "plantillas/MR/MR-05_DP_Estator.xlsx",
+    "sha256": "a1cc4f3ddbc444f61e33b33c27ec7a7e10ebc9b6b6c0d6b51e19ff0a825e8cb4"
+  },
+  {
+    "id": "MR-06",
+    "origen": "03_entregables/MR/MR-06_Generador_Sincrono.xlsx",
+    "archivo": "plantillas/MR/MR-06_Generador_Sincrono.xlsx",
+    "sha256": "483525711a027e058527164d6a4b362b9937191f02b83527fda512365dc5b0a2"
+  },
+  {
+    "id": "MR-07",
+    "origen": "03_entregables/MR/MR-07_Capabilidad_PQ.xlsx",
+    "archivo": "plantillas/MR/MR-07_Capabilidad_PQ.xlsx",
+    "sha256": "3d14ea0de84912d1b2c86b42b247ae77201e0ffbd60961563108b52e3d83e399"
+  },
+  {
+    "id": "MR-08",
+    "origen": "03_entregables/MR/MR-08_Arranque_Motores.xlsx",
+    "archivo": "plantillas/MR/MR-08_Arranque_Motores.xlsx",
+    "sha256": "305e14e46feb75ca531b95dc80895361e7488c64d2ffd37f9e4751c5b493d2e3"
+  },
+  {
+    "id": "MR-09",
+    "origen": "03_entregables/MR/MR-09_Dimensionamiento_Motor_Partidor.xlsx",
+    "archivo": "plantillas/MR/MR-09_Dimensionamiento_Motor_Partidor.xlsx",
+    "sha256": "2832a7f38603dcc8be826158f6131482f886bfd4ad56a6854dfd0d59cc786be5"
+  },
+  {
+    "id": "PR-01",
+    "origen": "03_entregables/PR/PR-01_Pararrayos_ZnO_Fuga.xlsx",
+    "archivo": "plantillas/PR/PR-01_Pararrayos_ZnO_Fuga.xlsx",
+    "sha256": "63ce52a9415c4891bec057634febe8c5db0254946c3cb0acdb243d7a2fa95631"
+  },
+  {
+    "id": "PR-02",
+    "origen": "03_entregables/PR/PR-02_Seleccion_Pararrayos.xlsx",
+    "archivo": "plantillas/PR/PR-02_Seleccion_Pararrayos.xlsx",
+    "sha256": "cd112c7e43ee73ded98c449ad3963101422c5f8fcbe61cfb2910fe678515a11f"
+  },
+  {
+    "id": "PR-03",
+    "origen": "03_entregables/PR/PR-03_Coordinacion_Aislacion.xlsx",
+    "archivo": "plantillas/PR/PR-03_Coordinacion_Aislacion.xlsx",
+    "sha256": "b0dd9d34052f164cbf9e88e7ff06dc7d22c087a0770d47e9d72cb11ccb4eabcf"
+  },
+  {
+    "id": "PR-04",
+    "origen": "03_entregables/PR/PR-04_Fuga_Contaminacion.xlsx",
+    "archivo": "plantillas/PR/PR-04_Fuga_Contaminacion.xlsx",
+    "sha256": "a1eeb35a0bab1ff1eccd8101bc9961c803ceda05134bbf0339f3b3f79b44fdb1"
+  },
+  {
+    "id": "PR-05",
+    "origen": "03_entregables/PR/PR-05_Distancias_Seguridad.xlsx",
+    "archivo": "plantillas/PR/PR-05_Distancias_Seguridad.xlsx",
+    "sha256": "349088d244a6b68c58d8020a0022e91eb607d76e02235f83776604c94cac5bd8"
+  },
+  {
+    "id": "PR-06",
+    "origen": "03_entregables/PR/PR-06_Correccion_atmosferica.xlsx",
+    "archivo": "plantillas/PR/PR-06_Correccion_atmosferica.xlsx",
+    "sha256": "ddefe74e672eecb6997b93ac850cbf9a2817a3d8ea7b86cb6137ab39ada97895"
+  },
+  {
+    "id": "PT-01",
+    "origen": "03_entregables/PT/PT-01_Resistividad_Wenner_Dos_Capas.xlsx",
+    "archivo": "plantillas/PT/PT-01_Resistividad_Wenner_Dos_Capas.xlsx",
+    "sha256": "fc8fe430522ec74f18ce69bc14fe5b305768aa7624a56023d7cc9d4114e6e066"
+  },
+  {
+    "id": "PT-02",
+    "origen": "03_entregables/PT/PT-02_Malla_Tierra_IEEE80.xlsx",
+    "archivo": "plantillas/PT/PT-02_Malla_Tierra_IEEE80.xlsx",
+    "sha256": "0d2c332255ac2bf5fab6fa7814e695713a4a19c6234373340cb8660d6297cbe1"
+  },
+  {
+    "id": "PT-03",
+    "origen": "03_entregables/PT/PT-03_Resistencia_PAT_Caida_Potencial.xlsx",
+    "archivo": "plantillas/PT/PT-03_Resistencia_PAT_Caida_Potencial.xlsx",
+    "sha256": "58a69b9506325cfdca9883f8ecf083b18343723521677e6fe2572d6b4881bb0d"
+  },
+  {
+    "id": "PT-04",
+    "origen": "03_entregables/PT/PT-04_Seccion_Conductor_Tierra.xlsx",
+    "archivo": "plantillas/PT/PT-04_Seccion_Conductor_Tierra.xlsx",
+    "sha256": "a44051cb796e7e78d6442f67a17506b1687ceddad026d9b09a81044c201c8537"
+  },
+  {
+    "id": "PT-05",
+    "origen": "03_entregables/PT/PT-05_Verificacion_PAT_Consumo.xlsx",
+    "archivo": "plantillas/PT/PT-05_Verificacion_PAT_Consumo.xlsx",
+    "sha256": "0b0bde8f0e985627908fc6e1c823ee8315628e752902d57be30fa6fd6bd989f8"
+  },
+  {
+    "id": "PT-06",
+    "origen": "03_entregables/PT/PT-06_Riesgo_Rayos_Informativo.xlsx",
+    "archivo": "plantillas/PT/PT-06_Riesgo_Rayos_Informativo.xlsx",
+    "sha256": "18342dcfb15e0e0801df5f14bd80af53771bfdb84b27d8b716888f4f0dd511ff"
+  },
+  {
+    "id": "SP-01",
+    "origen": "03_entregables/SP/SP-01_Cortocircuito_radial.xlsx",
+    "archivo": "plantillas/SP/SP-01_Cortocircuito_radial.xlsx",
+    "sha256": "2aa281ece4dd2bc906c1eff26daede3789ad2b5d6201213bcd0c4688cff561e7"
+  },
+  {
+    "id": "SP-02",
+    "origen": "03_entregables/SP/SP-02_Equipos_Icc_termico.xlsx",
+    "archivo": "plantillas/SP/SP-02_Equipos_Icc_termico.xlsx",
+    "sha256": "167a1f7ed33af860d9b5c572beb261e402df36abc47dfce78c27e0c5ea8c58a5"
+  },
+  {
+    "id": "SP-03",
+    "origen": "03_entregables/SP/SP-03_Caida_tension_alimentadores.xlsx",
+    "archivo": "plantillas/SP/SP-03_Caida_tension_alimentadores.xlsx",
+    "sha256": "0f8d34153ef6d0483bbe97a56403db3cc136df8bf4c1d3e00f6f097867aec1b5"
+  },
+  {
+    "id": "SP-04",
+    "origen": "03_entregables/SP/SP-04_Banco_condensadores_FP.xlsx",
+    "archivo": "plantillas/SP/SP-04_Banco_condensadores_FP.xlsx",
+    "sha256": "bc78f1a81ea777f6cdf54e44746585bc39fbd03dc16692c3b354f65e9428a90a"
+  },
+  {
+    "id": "SP-05",
+    "origen": "03_entregables/SP/SP-05_Filtro_armonico_sintonizado.xlsx",
+    "archivo": "plantillas/SP/SP-05_Filtro_armonico_sintonizado.xlsx",
+    "sha256": "5292a36e7fa2e8385e66a96934242034b5c6d59af7e2e7afca9c7decbcac880e"
+  },
+  {
+    "id": "SP-06",
+    "origen": "03_entregables/SP/SP-06_Armonicos_THD_TDD.xlsx",
+    "archivo": "plantillas/SP/SP-06_Armonicos_THD_TDD.xlsx",
+    "sha256": "4ba32895f5415194eca7da0a7dce48c2e705eb528d67960c3cec44bb459ec56e"
+  },
+  {
+    "id": "SP-07",
+    "origen": "03_entregables/SP/SP-07_Flicker_desequilibrio_variaciones.xlsx",
+    "archivo": "plantillas/SP/SP-07_Flicker_desequilibrio_variaciones.xlsx",
+    "sha256": "7c0d77e6748d4f706df9493d8d06585b4de9cf1be046f46bf495518fa5426400"
+  },
+  {
+    "id": "SP-08",
+    "origen": "03_entregables/SP/SP-08_Sobrecorriente_50_51.xlsx",
+    "archivo": "plantillas/SP/SP-08_Sobrecorriente_50_51.xlsx",
+    "sha256": "b0d125755beb56d01047479ccc1ffd690f35ae0e2b33f0529cf1e45cdb6a5d1f"
+  },
+  {
+    "id": "SP-09",
+    "origen": "03_entregables/SP/SP-09_Diferencial_transformador_87T.xlsx",
+    "archivo": "plantillas/SP/SP-09_Diferencial_transformador_87T.xlsx",
+    "sha256": "f2543fbe6eabebe7cdaf857c78dd1ec4696b96b4bc682c5934413abcd538ee6f"
+  },
+  {
+    "id": "SP-10",
+    "origen": "03_entregables/SP/SP-10_Distancia_21.xlsx",
+    "archivo": "plantillas/SP/SP-10_Distancia_21.xlsx",
+    "sha256": "51e00b409e18953d993969d7cbc3997167366e6f402198caa851e52f77ac9ca7"
+  },
+  {
+    "id": "SP-11",
+    "origen": "03_entregables/SP/SP-11_Generador_ajustes_partida.xlsx",
+    "archivo": "plantillas/SP/SP-11_Generador_ajustes_partida.xlsx",
+    "sha256": "8f8b9c488f14b7621bda7a8b871b3bd6327e48fa03017759ea8ae3142fe8dc82"
+  },
+  {
+    "id": "SP-12",
+    "origen": "03_entregables/SP/SP-12_Ensayo_secundario_reles.xlsx",
+    "archivo": "plantillas/SP/SP-12_Ensayo_secundario_reles.xlsx",
+    "sha256": "7fec2675a933d651e3e3bd67393667872a78988d2758a5a6b5d67d904ed508c1"
+  },
+  {
+    "id": "SP-13",
+    "origen": "03_entregables/SP/SP-13_Confiabilidad_SAIDI_SAIFI_CAIDI.xlsx",
+    "archivo": "plantillas/SP/SP-13_Confiabilidad_SAIDI_SAIFI_CAIDI.xlsx",
+    "sha256": "6a15770a8443ac64a7e56b384f088a8c1bf7e7fddb987b95eb6db32cbe6c39eb"
+  },
+  {
+    "id": "SP-14",
+    "origen": "03_entregables/SP/SP-14_Requisitos_generacion.xlsx",
+    "archivo": "plantillas/SP/SP-14_Requisitos_generacion.xlsx",
+    "sha256": "666dec1b24a738acb79a94b2b502d5b7ba18e6b04f01747bc410140835b11955"
+  },
+  {
+    "id": "SP-15",
+    "origen": "03_entregables/SP/SP-15_Medicion_transferencias_economicas.xlsx",
+    "archivo": "plantillas/SP/SP-15_Medicion_transferencias_economicas.xlsx",
+    "sha256": "75971a1c836607975f5c18ec1675931a7d4efc6c8cfa268cfa4cf5c0d9c09925"
+  },
+  {
+    "id": "TM-01",
+    "origen": "03_entregables/TM/TM-01_TC_Error_Relacion_Angulo.xlsx",
+    "archivo": "plantillas/TM/TM-01_TC_Error_Relacion_Angulo.xlsx",
+    "sha256": "5ca4add8d1a923a2ed0de49647a7e6e24c52078b9b24065753aa46c749eec847"
+  },
+  {
+    "id": "TM-02",
+    "origen": "03_entregables/TM/TM-02_TC_Excitacion_Punto_Codo.xlsx",
+    "archivo": "plantillas/TM/TM-02_TC_Excitacion_Punto_Codo.xlsx",
+    "sha256": "3f5286a972a37a8079a19608f4d11642a5936149468b04391830613398658d88"
+  },
+  {
+    "id": "TM-03",
+    "origen": "03_entregables/TM/TM-03_Dimensionamiento_TC_Saturacion.xlsx",
+    "archivo": "plantillas/TM/TM-03_Dimensionamiento_TC_Saturacion.xlsx",
+    "sha256": "59285cd8bec034147a2aa2cf6fb1ddb549cc344c0c0c71a59fad94797a4c9d5b"
+  },
+  {
+    "id": "TM-04",
+    "origen": "03_entregables/TM/TM-04_TT_Inductivo_Error_Angulo.xlsx",
+    "archivo": "plantillas/TM/TM-04_TT_Inductivo_Error_Angulo.xlsx",
+    "sha256": "e482f6a8d76545b136cfc131e276e2aaa339a1501bc37b5fe1ac9156996a2a56"
+  },
+  {
+    "id": "TM-05",
+    "origen": "03_entregables/TM/TM-05_TT_Capacitivo_Ferroresonancia.xlsx",
+    "archivo": "plantillas/TM/TM-05_TT_Capacitivo_Ferroresonancia.xlsx",
+    "sha256": "e03cc8b01def7661e002443acd9033827ace39474019325e98bdc3afab05d14e"
+  },
+  {
+    "id": "TM-06",
+    "origen": "03_entregables/TM/TM-06_Burden_Polaridad.xlsx",
+    "archivo": "plantillas/TM/TM-06_Burden_Polaridad.xlsx",
+    "sha256": "2565a615f4ac2711d236c8315fe1f6333ded951815a5a9cdf8f241c3f50560bd"
+  },
+  {
+    "id": "TR-17",
+    "origen": "03_entregables/TR/TR-17_Carga_y_Perdida_de_Vida.xlsx",
+    "archivo": "plantillas/TR/TR-17_Carga_y_Perdida_de_Vida.xlsx",
+    "sha256": "ace7d3f67494d5105d8a40dc8f4a02deb7159c85d602f21a081a8aafaa20e370"
+  },
+  {
+    "id": "TR-18",
+    "origen": "03_entregables/TR/TR-18_Resistencia_al_Cortocircuito.xlsx",
+    "archivo": "plantillas/TR/TR-18_Resistencia_al_Cortocircuito.xlsx",
+    "sha256": "545693735bec8305b60223fbc5c5e8a03104701fd46f394fba31cd79a0dfc964"
+  },
+  {
+    "id": "TR-19",
+    "origen": "03_entregables/TR/TR-19_Bushings_C1_C2_Tan_Delta.xlsx",
+    "archivo": "plantillas/TR/TR-19_Bushings_C1_C2_Tan_Delta.xlsx",
+    "sha256": "c6291e1d3d6d48d8ed039209e0da724dc6b2812c8981577288c5ea6ee188ea60"
+  },
+  {
+    "id": "TR-20",
+    "origen": "03_entregables/TR/TR-20_Humedad_Celulosa_Equilibrio.xlsx",
+    "archivo": "plantillas/TR/TR-20_Humedad_Celulosa_Equilibrio.xlsx",
+    "sha256": "d7228479a25badc15a86b80b4f080714facbb2f192865346d3c0c2d16072af35"
+  },
+  {
+    "id": "TR-21",
+    "origen": "03_entregables/TR/TR-21_Furanos_y_Grado_de_Polimerizacion.xlsx",
+    "archivo": "plantillas/TR/TR-21_Furanos_y_Grado_de_Polimerizacion.xlsx",
+    "sha256": "12249af0bbfd60fcedf5fafb5affbe471aa495b9c25fb557fab8c2c3bdb9ee58"
+  },
+  {
+    "id": "TR-22",
+    "origen": "03_entregables/TR/TR-22_OLTC_Comparacion_con_Fabrica.xlsx",
+    "archivo": "plantillas/TR/TR-22_OLTC_Comparacion_con_Fabrica.xlsx",
+    "sha256": "4feee3c23e4a798fbda995cbc1ce3f3a6fd62513fe265d5b818944ac432c9c96"
+  },
+  {
+    "id": "TR-23",
+    "origen": "03_entregables/TR/TR-23_Distribucion_Rutina_y_Eficiencia.xlsx",
+    "archivo": "plantillas/TR/TR-23_Distribucion_Rutina_y_Eficiencia.xlsx",
+    "sha256": "2266754474e380ffec9bea68e5958d25a11381325af6442226c035ad556fa28c"
+  },
+  {
+    "id": "TR-24",
+    "origen": "03_entregables/TR/TR-24_Transformadores_secos.xlsx",
+    "archivo": "plantillas/TR/TR-24_Transformadores_secos.xlsx",
+    "sha256": "d746bcf5da310ca92f20e5cd487a2725b008039ce46d634e77a9e3f051cddb6a"
+  },
+  {
+    "id": "TR-25",
+    "origen": "03_entregables/TR/TR-25_Reactores_shunt.xlsx",
+    "archivo": "plantillas/TR/TR-25_Reactores_shunt.xlsx",
+    "sha256": "546d5d214f41b28b38bcc5192ebb739c409840dfde6c973735ac248795c637b2"
+  },
+  {
+    "id": "TR-26",
+    "origen": "03_entregables/TR/TR-26_Operacion_en_paralelo.xlsx",
+    "archivo": "plantillas/TR/TR-26_Operacion_en_paralelo.xlsx",
+    "sha256": "2b0080e504c10658343a6eb2557babd8c6ee1be35264465ecc359d2305503ce8"
+  },
+  {
+    "id": "TR-27",
+    "origen": "03_entregables/TR/TR-27_Armonicos_y_factor_K.xlsx",
+    "archivo": "plantillas/TR/TR-27_Armonicos_y_factor_K.xlsx",
+    "sha256": "f416e9cae95c38ed663a33dd6e510453ed313a4e80a8d7d6f38a92d4910e0903"
+  },
+  {
+    "id": "TR-28",
+    "origen": "03_entregables/TR/TR-28_VHz_Inrush_apoyo.xlsx",
+    "archivo": "plantillas/TR/TR-28_VHz_Inrush_apoyo.xlsx",
+    "sha256": "7ab654fdbd6e7f4a7b291ca4557e5b057a8ee5cb15914bc40d109cf9183e85c4"
+  },
+  {
+    "id": "TR-29",
+    "origen": "03_entregables/TR/TR-29_Evaluacion_economica_perdidas.xlsx",
+    "archivo": "plantillas/TR/TR-29_Evaluacion_economica_perdidas.xlsx",
+    "sha256": "b30eb18dfc5c440b76869519f84b63b3f7393dbf5ef05bfe60cb7422462b2b67"
+  },
+  {
+    "id": "TR-30",
+    "origen": "03_entregables/TR/TR-30_Recepcion_SAT.xlsx",
+    "archivo": "plantillas/TR/TR-30_Recepcion_SAT.xlsx",
+    "sha256": "cd15d25e53b14567a42924a1bedb260b27f146c00f4d2537a9ebc303bc7ac8bd"
+  },
+  {
+    "id": "TB-01",
+    "origen": "03_entregables/01_Relacion_de_Transformacion_y_Grupo.xlsx",
+    "archivo": "plantillas/TR_base/01_Relacion_de_Transformacion_y_Grupo.xlsx",
+    "sha256": "c64c082d35e3df6777bb16e0fd1d1743572d912d4ba1fb53bdc3019a89d39259"
+  },
+  {
+    "id": "TB-02",
+    "origen": "03_entregables/02_Resistencia_de_Devanados.xlsx",
+    "archivo": "plantillas/TR_base/02_Resistencia_de_Devanados.xlsx",
+    "sha256": "96343e0ac52c02259b8e7f684ac9e269f13c52a189d089d23e7eba7fb148f8fd"
+  },
+  {
+    "id": "TB-03",
+    "origen": "03_entregables/03_Perdidas_y_Corriente_en_Vacio.xlsx",
+    "archivo": "plantillas/TR_base/03_Perdidas_y_Corriente_en_Vacio.xlsx",
+    "sha256": "206ff38994537a49eb8b39df061a8b68785d1113133fa65d14b69b9c5a74576c"
+  },
+  {
+    "id": "TB-04",
+    "origen": "03_entregables/04_Impedancia_y_Perdidas_en_Carga.xlsx",
+    "archivo": "plantillas/TR_base/04_Impedancia_y_Perdidas_en_Carga.xlsx",
+    "sha256": "c08e7eee6b439b55799c12adab1c1bdd10bea7059f9b96cfc8c1dc30e96864ac"
+  },
+  {
+    "id": "TB-05",
+    "origen": "03_entregables/05_Resistencia_de_Aislacion_IR_PI.xlsx",
+    "archivo": "plantillas/TR_base/05_Resistencia_de_Aislacion_IR_PI.xlsx",
+    "sha256": "ca668839970690d48a755f8c5ab8a6a2758ce7dcc974146e6a9089caadda7cae"
+  },
+  {
+    "id": "TB-06",
+    "origen": "03_entregables/06_Factor_de_Potencia_tan_delta_Capacitancia.xlsx",
+    "archivo": "plantillas/TR_base/06_Factor_de_Potencia_tan_delta_Capacitancia.xlsx",
+    "sha256": "eb6a08af15ec9c7a445dbcfc8d1919ccdbb91859e82d50b7f7de97919e51c175"
+  },
+  {
+    "id": "TB-07",
+    "origen": "03_entregables/07_Tension_Aplicada_e_Inducida.xlsx",
+    "archivo": "plantillas/TR_base/07_Tension_Aplicada_e_Inducida.xlsx",
+    "sha256": "f534654f3aceccf202a2ead6adfdad2007dc0d09a15a4a4f3f84e502adc4d6c3"
+  },
+  {
+    "id": "TB-08",
+    "origen": "03_entregables/08_Impulso_Atmosferico.xlsx",
+    "archivo": "plantillas/TR_base/08_Impulso_Atmosferico.xlsx",
+    "sha256": "b53f9a4230ab9d5e08ce423f96667abe1151cd3779315ac9b4b599bb62a6a560"
+  },
+  {
+    "id": "TB-09",
+    "origen": "03_entregables/09_Descargas_Parciales.xlsx",
+    "archivo": "plantillas/TR_base/09_Descargas_Parciales.xlsx",
+    "sha256": "6ada80a0e4d16723c718274ad66ce9ec6e5731437dc592dc0e318b37100ed6df"
+  },
+  {
+    "id": "TB-10",
+    "origen": "03_entregables/10_Calentamiento.xlsx",
+    "archivo": "plantillas/TR_base/10_Calentamiento.xlsx",
+    "sha256": "54e38fff53cd825c6a401171f8cedc21ccef1ba96737b612a93ababfe4b4fae9"
+  },
+  {
+    "id": "TB-11",
+    "origen": "03_entregables/11_Nivel_de_Ruido.xlsx",
+    "archivo": "plantillas/TR_base/11_Nivel_de_Ruido.xlsx",
+    "sha256": "5bd817c33dd4d3aa033ff378f670b99ec793122982c2acddc8e0f8c165fa0828"
+  },
+  {
+    "id": "TB-12",
+    "origen": "03_entregables/12_FRA_Respuesta_en_Frecuencia.xlsx",
+    "archivo": "plantillas/TR_base/12_FRA_Respuesta_en_Frecuencia.xlsx",
+    "sha256": "a89e6470aeff853e5e0658dfc7e055eebae693323f58444694bb8b9a88b0985b"
+  },
+  {
+    "id": "TB-13",
+    "origen": "03_entregables/13_DGA_Gases_Disueltos.xlsx",
+    "archivo": "plantillas/TR_base/13_DGA_Gases_Disueltos.xlsx",
+    "sha256": "bdd756f9dda0530e5e4c4289256c4170bbae1e7ba1b1207eca29eabaf84459c8"
+  },
+  {
+    "id": "TB-14",
+    "origen": "03_entregables/14_Aceite_Aislante.xlsx",
+    "archivo": "plantillas/TR_base/14_Aceite_Aislante.xlsx",
+    "sha256": "121ef45d6d1bbabcf410265299a47a76cae226574b1cfa171d730edd51677060"
+  },
+  {
+    "id": "TB-15",
+    "origen": "03_entregables/15_Corriente_de_Excitacion_Baja_Tension.xlsx",
+    "archivo": "plantillas/TR_base/15_Corriente_de_Excitacion_Baja_Tension.xlsx",
+    "sha256": "f3fe0107c2a669984747c93f1e546e61a91744dd5b76a899609b19e0aba02638"
+  },
+  {
+    "id": "TB-16",
+    "origen": "03_entregables/16_Impedancia_de_Secuencia_Cero.xlsx",
+    "archivo": "plantillas/TR_base/16_Impedancia_de_Secuencia_Cero.xlsx",
+    "sha256": "cb7dd2b24ee0387bf09d7a968e4bb628e48c469c584c2a7253942a9f150d4dda"
+  }
+]

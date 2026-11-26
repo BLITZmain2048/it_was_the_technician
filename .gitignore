@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.registro.json
+~$*.xlsx
+.DS_Store
